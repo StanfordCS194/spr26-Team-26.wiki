@@ -1,3 +1,6 @@
+
+
+
 # Team Nemoral
 
 > *Stanford CS194 — Senior Capstone Project, Spring 2026*
@@ -7,7 +10,8 @@
 ## Team Logo
 
 ```
-     A G E N T   ·   T e a m  2 6   ·   S P 2 6
+<img width="1536" height="1024" alt="Futuristic logo for Nemoral AI" src="https://github.com/user-attachments/assets/6b1c3bde-b984-481f-a8c1-5444a8dd82bf" />
+     
 ```
 
 *Replace with a real logo if you have one — drop a PNG in and swap the block above.*
@@ -50,7 +54,7 @@ Training loops, hyperparameter tuning, AutoResearch — harder, better, faster, 
 |---|---|---|---|---|---|
 | \[Member 1\] | | Manager Agent / Orchestration | \[e.g. LLM tooling, agent frameworks\] | \[e.g. distributed systems\] | [@handle](https://github.com/handle) |
 | \[Member 2\] | | Data Generator | \[e.g. data pipelines, HF ecosystem\] | \[e.g. frontend\] | [@handle](https://github.com/handle) |
-| Matthew Torre | | AutoResearch Loop | ML systems, PyTorch, probabilistic ML, evaluation methodology, distributed systems | Cloud billing APIs, DevOps | [@MatthewTorre](https://github.com/MatthewTorre) |
+| Matthew Torre | ![MATT_NEW](https://github.com/user-attachments/assets/e716f785-cf35-4102-9c2f-2a6e5be477b7) | AutoResearch Loop | ML systems, PyTorch, probabilistic ML, evaluation methodology, distributed systems | Cloud billing APIs, DevOps | [@MatthewTorre](https://github.com/MatthewTorre) |
 | \[Member 4\] | | Cost Manager + Tinker Infra | \[e![alt](url).g. cloud APIs, DevOps\] | \[e.g. ML architecture\] | [@handle](https://github.com/handle) |
 | \[Member 5\] | | Observability + UI | \[e.g. dashboards, full stack\] | \[e.g. ML training internals\] | [@handle](https://github.com/handle) |
 
