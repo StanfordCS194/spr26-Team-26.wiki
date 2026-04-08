@@ -50,7 +50,7 @@ Training loops, hyperparameter tuning, AutoResearch — harder, better, faster, 
 |---|---|---|---|---|---|
 | \[Member 1\] | | Manager Agent / Orchestration | \[e.g. LLM tooling, agent frameworks\] | \[e.g. distributed systems\] | [@handle](https://github.com/handle) |
 | \[Member 2\] | | Data Generator | \[e.g. data pipelines, HF ecosystem\] | \[e.g. frontend\] | [@handle](https://github.com/handle) |
-| Matthew Torre | ![Matthew Torre](https://github.com/MatthewTorre.png) | AutoResearch Loop | ML systems, PyTorch, probabilistic ML, evaluation methodology, distributed systems | Cloud billing APIs, DevOps | [@MatthewTorre](https://github.com/MatthewTorre) |
+| Matthew Torre | | AutoResearch Loop | ML systems, PyTorch, probabilistic ML, evaluation methodology, distributed systems | Cloud billing APIs, DevOps | [@MatthewTorre](https://github.com/MatthewTorre) |
 | \[Member 4\] | | Cost Manager + Tinker Infra | \[e.g. cloud APIs, DevOps\] | \[e.g. ML architecture\] | [@handle](https://github.com/handle) |
 | \[Member 5\] | | Observability + UI | \[e.g. dashboards, full stack\] | \[e.g. ML training internals\] | [@handle](https://github.com/handle) |
 
