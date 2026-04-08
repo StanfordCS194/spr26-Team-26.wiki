@@ -1,4 +1,4 @@
-# Team Nemoral
+![MATT_NEW](https://github.com/user-attachments/assets/13bf0967-8dc5-42ed-9209-efeeeab87c0b)# Team Nemoral
 
 > *Stanford CS194 — Senior Capstone Project, Spring 2026*
 
