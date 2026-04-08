@@ -9,8 +9,10 @@
 ```
      A G E N T   ·   T e a m  2 6   ·   S P 2 6
 ```
+<img width="1536" height="1024" alt="Futuristic logo for Nemoral AI" src="https://github.com/user-attachments/assets/cb0d7027-066f-44ac-8804-22d6d0a08216" />
 
-*Replace with a real logo if you have one — drop a PNG in and swap the block above.*
+
+
 
 ---
 
