@@ -1,4 +1,4 @@
-![MATT_NEW](https://github.com/user-attachments/assets/13bf0967-8dc5-42ed-9209-efeeeab87c0b)# Team Nemoral
+# Team Nemoral
 
 > *Stanford CS194 — Senior Capstone Project, Spring 2026*
 
@@ -9,10 +9,8 @@
 ```
      A G E N T   ·   T e a m  2 6   ·   S P 2 6
 ```
-<img width="1536" height="1024" alt="Futuristic logo for Nemoral AI" src="https://github.com/user-attachments/assets/cb0d7027-066f-44ac-8804-22d6d0a08216" />
 
-
-
+*Replace with a real logo if you have one — drop a PNG in and swap the block above.*
 
 ---
 
@@ -53,7 +51,7 @@ Training loops, hyperparameter tuning, AutoResearch — harder, better, faster, 
 | \[Member 1\] | | Manager Agent / Orchestration | \[e.g. LLM tooling, agent frameworks\] | \[e.g. distributed systems\] | [@handle](https://github.com/handle) |
 | \[Member 2\] | | Data Generator | \[e.g. data pipelines, HF ecosystem\] | \[e.g. frontend\] | [@handle](https://github.com/handle) |
 | Matthew Torre | | AutoResearch Loop | ML systems, PyTorch, probabilistic ML, evaluation methodology, distributed systems | Cloud billing APIs, DevOps | [@MatthewTorre](https://github.com/MatthewTorre) |
-| \[Member 4\] | | Cost Manager + Tinker Infra | \[e.g. cloud APIs, DevOps\] | \[e.g. ML architecture\] | [@handle](https://github.com/handle) |
+| \[Member 4\] | | Cost Manager + Tinker Infra | \[e![alt](url).g. cloud APIs, DevOps\] | \[e.g. ML architecture\] | [@handle](https://github.com/handle) |
 | \[Member 5\] | | Observability + UI | \[e.g. dashboards, full stack\] | \[e.g. ML training internals\] | [@handle](https://github.com/handle) |
 
 ### Expertise Coverage
@@ -74,7 +72,7 @@ Training loops, hyperparameter tuning, AutoResearch — harder, better, faster, 
 
 | Channel | Link / Info |
 |---|---|
-| Slack | [#team-26](https://stanford-cs194.slack.com/) (update with your channel link) |
+| Slack | [#team-26](https://stanford.enterprise.slack.com/archives/C0AR51QG5T8) (update with your channel link) |
 | Team Email | [team26@stanford.edu](mailto:team26@stanford.edu) (update if different) |
 | Weekly Standup | (add day/time and Zoom link) |
 | GitHub Issues | [Issues](https://github.com/StanfordCS194/spr26-Team-26/issues) |
@@ -83,6 +81,8 @@ Training loops, hyperparameter tuning, AutoResearch — harder, better, faster, 
 ---
 
 ## Useful Links
+![MATT_NEW](https://github.com/user-attachments/assets/f793f561-a427-405a-bacf-96a85b95da61)
+
 
 - • [Repository](https://github.com/StanfordCS194/spr26-Team-26)
 - • [Product Requirements Doc (PRD)](https://github.com/StanfordCS194/spr26-Team-26/blob/main/prd.md)
