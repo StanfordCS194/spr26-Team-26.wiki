@@ -18,6 +18,9 @@ Training loops, hyperparameter tuning, AutoResearch — harder, better, faster, 
 
 ---
 
+V_1 PRD:
+[CS194W Final PRD](https://github.com/StanfordCS194/spr26-Team-26/blob/main/CS194W%20Final%20PRD.pdf)
+
 ## Project Synopsis
 
 **AutoTrain Agent** is an end-to-end autonomous ML training agent that turns a plain-English prompt and a hard budget cap into a fully trained, saved model — with no infrastructure knowledge required.
