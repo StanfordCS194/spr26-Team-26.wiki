@@ -18,7 +18,8 @@ Training loops, hyperparameter tuning, AutoResearch — harder, better, faster, 
 
 ---
 
-V_1 PRD:
+CS194 PRD V1: Autonomous ML Training Agent
+
 [CS194W Final PRD](https://github.com/StanfordCS194/spr26-Team-26/blob/main/CS194W%20Final%20PRD.pdf)
 
 ## Project Synopsis
