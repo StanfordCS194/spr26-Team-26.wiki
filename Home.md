@@ -2,6 +2,11 @@
 
 > *Stanford CS194 — Senior Capstone Project, Spring 2026*
 
+
+Complete Spec + Documentation / Project Function Reference/: 
+
+https://nemoralspec-r3db1pj5v-sidsoc12s-projects.vercel.app/
+
 ---
 
 ## Team Logo
