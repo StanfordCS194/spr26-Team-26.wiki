@@ -27,6 +27,12 @@ CS194 PRD V1: Autonomous ML Training Agent
 
 [CS194W Final PRD](https://github.com/StanfordCS194/spr26-Team-26/blob/main/CS194W%20Final%20PRD.pdf)
 
+## AutoResearch System Map (PDF)
+
+Authored by **Matthew Torre** (CS194 Spring 2026, Team 26). [file:2]
+
+👉 [AutoResearch System Map & PROPOSE Loop (PDF)](https://github.com/StanfordCS194/spr26-Team-26/blob/main/PROPOSE.pdf)
+
 ## Project Synopsis
 
 **AutoTrain Agent** is an end-to-end autonomous ML training agent that turns a plain-English prompt and a hard budget cap into a fully trained, saved model — with no infrastructure knowledge required.
