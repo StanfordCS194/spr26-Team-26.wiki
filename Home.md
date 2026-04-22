@@ -62,7 +62,7 @@ Authored by **Matthew Torre** (CS194 Spring 2026, Team 26). [file:2]
 | \[Member 1\] | | Manager Agent / Orchestration | \[e.g. LLM tooling, agent frameworks\] | \[e.g. distributed systems\] | [@handle](https://github.com/handle) |
 | \[Member 2\] | | Data Generator | \[e.g. data pipelines, HF ecosystem\] | \[e.g. frontend\] | [@handle](https://github.com/handle) |
 | Matthew Torre | ![Matthew Torre](https://github.com/user-attachments/assets/e716f785-cf35-4102-9c2f-2a6e5be477b7) | AutoResearch Loop | ML systems, PyTorch, probabilistic ML, evaluation methodology, distributed systems | Cloud billing APIs, DevOps | [@MatthewTorre](https://github.com/MatthewTorre) |
-| Hayley Antczak | ![Hayley Antczak](https://github.com/hayleyantczak.png) | AutoResearch Loop | Machine Learning Systems, LLM Experimentation & Fine-Tuning, Full-Stack Engineering | Cloud billing APIs, DevOps | [@hayleyantczak](https://github.com/HayleyAntczak) |
+| Hayley Antczak | ![Hayley Antczak](https://github.com/hayleyantczak.png) | AutoResearch Loop | Machine Learning Systems, LLM Experimentation & Fine-Tuning, Full-Stack Engineering | Cloud Infrastructure, DevOps, Scalable Systems | [@hayleyantczak](https://github.com/HayleyAntczak) |
 | \[Member 5\] | | Observability + UI | \[e.g. dashboards, full stack\] | \[e.g. ML training internals\] | [@handle](https://github.com/handle) |
 
 ### Expertise Coverage
