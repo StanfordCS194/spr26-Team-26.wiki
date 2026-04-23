@@ -38,7 +38,7 @@ We built and demoed a functional prototype (the ML Training Agent) so interviews
 
 ---
 
-## 3. Real-Time Interactions with Target Audience (Matthew's interview)
+## 3. Real-Time Interactions with Target Audience 
 
 | Session | Profile | Format | Duration |
 |---------|---------|--------|---------|
@@ -46,6 +46,8 @@ We built and demoed a functional prototype (the ML Training Agent) so interviews
 | 2 | Non-ML student — Electrical Engineering | Live demo + interview | ~20 min |
 | 3 | CS student (ML background) | Live demo + interview | ~20 min |
 | 4 | Early-stage founder (vertical SaaS interest) | Discussion + demo walkthrough | ~25 min |
+| 5 | Computer Science Undergraduate Student | Live demo, interview, and discussion | ~20 min |
+
 
 **Total real-time interactions: 4**
 
