@@ -66,8 +66,6 @@ We demoed a dashboard artifact that demonstrates the tool in action and allows t
 5. **AutoResearch Loop** — Iteratively proposes hyperparameter changes, tests them, keeps improvements and reverts regressions
 6. **Finalization** — Saves model weights, serializes research diary, reports final metrics
 
-The demo showed a completed run achieving **94.7% Val Accuracy**, **F1 = 0.923**, **Training Loss = 0.1216**, at a cost of **$37.99 / $50.00 budget** over 12 AutoResearch iterations.
-
 ### How We Measured Response
 
 - **Subjective observation** during live walkthrough (reactions, questions asked, confusion points)
