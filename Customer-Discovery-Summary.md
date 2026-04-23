@@ -79,6 +79,8 @@ We demoed a dashboard artifact that demonstrates the tool in action and allows t
 
 ## 5. Data Collected
 
+In addition to the subjective observations below, the interviews provided us with other valuable insights. For example, we were able to see where the interviewees struggled to navigate the prototype and the kinds of tasks that they are building models for, which will help inform our design decisions. We also collected information about the current tools they are using to help them build ML models and how much time the process takes.
+
 ### Interview Feedback Table
 
 | Participant | Background | Current ML Workflow | Biggest Pain Point | Skepticism About AutoTrain | Feature Requests / Missing | Best Use Case Identified | UI/UX Feedback |
