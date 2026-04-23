@@ -46,7 +46,7 @@ We built and demoed a functional prototype (the ML Training Agent) so interviews
 | 2 | Non-ML student — Electrical Engineering | Live demo + interview | ~20 min |
 | 3 | CS student (ML background) | Live demo + interview | ~20 min |
 | 4 | Early-stage founder (vertical SaaS interest) | Discussion + demo walkthrough | ~25 min |
-| 5 | Computer Science Undergraduate Student | Live demo, interview, and discussion | ~20 min |
+| 5 | Computer Science Undergraduate Student (Information Track) | Live demo, interview, and discussion | ~20 min |
 
 
 **Total real-time interactions: 4**
@@ -87,7 +87,7 @@ We demoed a dashboard artifact that demonstrates the tool in action and allows t
 | User 2 | Electrical Engineering (non-ML) | MATLAB scripts, no deep learning experience | Setting up GPU environments and dependencies | Skeptical about AutoResearch producing meaningful hyperparameter changes vs. random search | Some visibility into how the code is changing (lower priority); data discovery explanation | Signal classification on sensor data | Wants to understand model selection rationale; "choose whatever you think is best" is fine but explain why |
 | User 3 | CS / ML background | PyTorch training loops, manual HF fine-tuning | Hyperparameter tuning time and compute cost management | Less skeptical — interested in AutoResearch correctness and convergence guarantees | Agent vs. human optionality (ability to intervene mid-run) | LLM fine-tuning for custom domains | Likes the AutoResearch iteration log; wants diff view of config changes |
 | User 4 | Early-stage founder | No ML pipeline — outsourcing or skipping | Speed to prototype; doesn't have ML engineers | Concerned about cost predictability and whether the model will be good enough to demo | Model selection options (allow some user guidance) | Anyone building a vertical SaaS MVP that needs an ML component | Clean, minimal — appreciates the budget usage bar and COMPLETE status |
-| User 5 | Undergraduate Computer Science Student | Finding suitable data, formatting the data, training with PyTorch, evaluation | Finding accurate and relevant data, especially for projects where there is not much data available to begin with | A summary of, sources for, and access to the data that has been collected | Did not understand what some of the widgets on the dashboard meant | Customer Relationship Management (CRM) | Dashboard is responsive and engaging; Would like to see the suggested prompt changed to a different use case|
+| User 5 | Undergraduate Computer Science Student | Finding suitable data, formatting the data, then consulting AI tools to do the actual coding  | Finding accurate and relevant data, especially for projects where there is not much data available to begin with | A summary of, sources for, and access to the data that has been collected | Did not understand what some of the widgets on the dashboard meant | Customer Relationship Management (CRM) | Dashboard is responsive and engaging; Would like to see the suggested prompt changed to a different use case|
 
 
 ## 5. Planned PRD Updates Based on Learnings
