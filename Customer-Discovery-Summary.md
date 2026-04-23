@@ -56,7 +56,7 @@ Given that our primary target (non-ML domain experts) requires deliberate recrui
 
 ### Prototype Description
 
-We demoed a **fully functional autonomous ML training agent** that accepts a plain-English objective (e.g., *"Classify sentiment in movie reviews"*) and a budget cap, then autonomously:
+We demoed a dashboard artifact that demonstrates the tool in action and allows the user to interact with something tangible. 
 
 1. **Manager Init** — Parses the task and initializes the orchestration pipeline
 2. **Data Discovery** — Queries HuggingFace Hub, finds and scores candidate datasets (e.g., 42,000 samples for the sentiment task)
