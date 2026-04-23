@@ -1,5 +1,6 @@
 # Customer Discovery Summary
 > CS194W — Team 26 (Team Nemoral) · Spring 2026
+Authored: Matthew Torre 
 
 ---
 
@@ -87,24 +88,8 @@ The demo showed a completed run achieving **94.7% Val Accuracy**, **F1 = 0.923**
 | User 3 | CS / ML background | PyTorch training loops, manual HF fine-tuning | Hyperparameter tuning time and compute cost management | Less skeptical — interested in AutoResearch correctness and convergence guarantees | Agent vs. human optionality (ability to intervene mid-run) | LLM fine-tuning for custom domains | Likes the AutoResearch iteration log; wants diff view of config changes |
 | User 4 | Early-stage founder | No ML pipeline — outsourcing or skipping | Speed to prototype; doesn't have ML engineers | Concerned about cost predictability and whether the model will be good enough to demo | Model selection options (allow some user guidance) | Anyone building a vertical SaaS MVP that needs an ML component | Clean, minimal — appreciates the budget usage bar and COMPLETE status |
 
-### Quantitative Signal (Demo Run)
 
-| Metric | Value |
-|--------|-------|
-| Final F1 Score | 0.923 |
-| Val Accuracy | 94.7% |
-| Training Loss | 0.1216 |
-| Total Cost | $37.99 / $50.00 |
-| AutoResearch Iterations | 12 |
-| Improvements Kept | 5 of 7 tested |
-| Improvements Reverted | 2 of 7 tested |
-| Dataset Size | 42,000 samples |
-| Base Model | distilbert-base-uncased |
-| Strategy | LoRA Fine-tuning |
-
----
-
-## 6. PRD Updates Based on Learnings
+## 5. Planned PRD Updates Based on Learnings
 
 Based on our customer discovery, we are updating the PRD in the following ways:
 
