@@ -79,7 +79,7 @@ We demoed a dashboard artifact that demonstrates the tool in action and allows t
 
 ## 5. Data Collected
 
-In addition to the subjective observations below, the interviews provided us with other valuable insights. For example, we were able to see where the interviewees struggled to navigate the prototype and the kinds of tasks that they are building models for, which will help inform our design decisions. We also collected information about the current tools they are using to help them build ML models and how much time the process takes.
+In addition to the subjective observations below, the interviews provided us with other valuable insights. For example, we were able to see where the interviewees needed extra guidance navigating the prototype and the kinds of tasks that they wanted to use it for, which will help inform our design decisions. We also collected information about the tools they currently use to help them build ML models and how much time the process takes.
 
 ### Interview Feedback Table
 
