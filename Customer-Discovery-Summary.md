@@ -5,9 +5,9 @@
 
 ## 1. Target Audience — Who Is the Desperate User?
 
-Our target audience is **non-expert ML practitioners** — people who have a clear machine learning task in mind (e.g., "classify sentiment in customer reviews," "detect anomalies in sensor data") but lack the expertise, time, or infrastructure to execute the full training pipeline themselves. Within this broad group, we identified two primary desperate-user segments:
+Our target audience is **non-expert ML practitioners**: people who have a clear machine learning task in mind (e.g., "classify sentiment in customer reviews," "detect anomalies in sensor data") but lack the expertise, time, or infrastructure to execute the full training pipeline themselves. Within this broad group, we identified two primary desperate-user segments:
 
-**Segment A — Domain Experts in Non-ML Fields (Primary)**
+**Segment A: Domain Experts in Non-ML Fields (Primary)**
 Researchers, engineers, and practitioners in fields like nursing, electrical engineering, biology, and finance who want to apply ML to domain-specific problems. They understand their data and their goal, but hit a wall the moment they need to choose a model architecture, set up GPU compute, tune hyperparameters, or interpret training curves. For them, the current process involves either months of self-study, hiring an ML consultant, or simply giving up.
 
 **Segment B — Early-Stage Founders / Vertical SaaS Builders (Secondary)**
@@ -22,10 +22,7 @@ For Segment A, the status quo means their research is blocked by infrastructure 
 
 We pursued expertise through three parallel channels:
 
-**a) Direct immersion in the problem space**
-Two team members (Matthew Torre, Hayley Antczak) have firsthand experience with ML training pipelines — from LoRA fine-tuning to distributed GPU training. This gave us a strong baseline model of where expert practitioners spend time, so we could identify which steps are genuinely opaque to non-experts.
-
-**b) Structured user interviews**
+**A) Structured user interviews**
 We conducted structured interviews using a consistent question set (see [Interview Template](https://docs.google.com/document/d/1qniUblNBqe3PyNw4AI-Ca4niaMs2Xl2Z9bKsYv2qzCU/edit)) that probed:
 - What the current model-building workflow looks like for them
 - Time costs and frustration points
@@ -36,16 +33,16 @@ We conducted structured interviews using a consistent question set (see [Intervi
 We specifically targeted **non-ML students** (Nursing, EE) to stress-test our assumptions from the perspective of users with zero ML background.
 
 **c) Prototype-driven learning**
-We built and demoed a functional prototype (the ML Training Agent at `localhost:5174`) so interviews could be grounded in a real artifact rather than abstract descriptions. This dramatically improved the quality and specificity of feedback we received.
+We built and demoed a functional prototype (the ML Training Agent) so interviews could be grounded in a real artifact rather than abstract descriptions. This dramatically improved the quality and specificity of feedback we received.
 
 ---
 
-## 3. Real-Time Interactions with Target Audience
+## 3. Real-Time Interactions with Target Audience (Matthew's interview)
 
 | Session | Profile | Format | Duration |
 |---------|---------|--------|---------|
-| 1 | Non-ML student — Nursing | Live demo + interview | ~30 min |
-| 2 | Non-ML student — Electrical Engineering | Live demo + interview | ~30 min |
+| 1 | Non-ML student — Nursing | Live demo + interview | ~20 min |
+| 2 | Non-ML student — Electrical Engineering | Live demo + interview | ~20 min |
 | 3 | CS student (ML background) | Live demo + interview | ~20 min |
 | 4 | Early-stage founder (vertical SaaS interest) | Discussion + demo walkthrough | ~25 min |
 
@@ -59,7 +56,7 @@ Given that our primary target (non-ML domain experts) requires deliberate recrui
 
 ### Prototype Description
 
-We demoed a **fully functional autonomous ML training agent** ([live demo](http://localhost:5174/)) that accepts a plain-English objective (e.g., *"Classify sentiment in movie reviews"*) and a budget cap, then autonomously:
+We demoed a **fully functional autonomous ML training agent** that accepts a plain-English objective (e.g., *"Classify sentiment in movie reviews"*) and a budget cap, then autonomously:
 
 1. **Manager Init** — Parses the task and initializes the orchestration pipeline
 2. **Data Discovery** — Queries HuggingFace Hub, finds and scores candidate datasets (e.g., 42,000 samples for the sentiment task)
