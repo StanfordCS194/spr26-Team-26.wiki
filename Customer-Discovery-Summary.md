@@ -50,7 +50,7 @@ We built and demoed a functional prototype (the ML Training Agent) so interviews
 | 6 | Computer Science Undergraduate Student and Student Researcher (AI track) | Live demo, interview, and discussion | ~10 min |
 
 
-**Total real-time interactions: 4**
+**Total real-time interactions: 5**
 
 Given that our primary target (non-ML domain experts) requires deliberate recruitment outside CS circles, this represents our Week 1 baseline. We are actively scheduling additional sessions with nursing faculty, EE lab researchers, and startup contacts.
 
