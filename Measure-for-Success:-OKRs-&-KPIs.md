@@ -21,7 +21,7 @@
 
 | | Objectives and Key Results (OKRs) | Score | Notes |
 |---|---|---|---|
-| **O** | Deliver an autonomous ML training agent that enables any student or researcher to go from a plain-English prompt and a hard budget cap to a fully trained, saved model — with zero infrastructure setup required — by June 20, 2026. | 0.5 | System architecture defined; MVP build (Features 0–2 + Cost Manager) targeting May 5. |
+| **O** | Deliver an autonomous ML training agent that enables any student or researcher to go from a plain-English prompt and a hard budget cap to a fully trained, saved model; with zero infrastructure setup required: by June 10, 2026. | 0.5 | System architecture defined; MVP build (Features 0–2 + Cost Manager) targeting May 5. |
 | **KR1** | The system completes ≥ 80% of baseline classification tasks end-to-end without any human intervention. | 0.3 | End-to-end pipeline not yet integrated; individual features under active development. |
 | **KR2** | The AutoResearch loop improves the baseline model by ≥ 3% on the primary evaluation metric (F1 / validation accuracy) via automated hyperparameter and architectural tuning. | 0.3 | AutoResearch loop build starts Week 4 (May 6); random-search strategy confirmed for MVP. |
 | **KR3** | At least 3 real users (grad students or researchers outside the team) successfully train a model end-to-end using the agent before Demo Day. | 0.3 | User testing planned for Weeks 7–8 after system hardening. |
