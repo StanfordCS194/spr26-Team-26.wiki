@@ -4,8 +4,8 @@ This page describes our test plan for user testing of the Autonomous ML Training
 
 ## 1. Goals of User Testing
 
-- Validate that first-time users can go from a natural language training prompt and budget cap to a successful model training run with minimal guidance.[page:1]
-- Measure whether our current UX surfaces the core value propositions (automatic data discovery, cost guardrails, AutoResearch improvements) clearly to non-team members.[page:1]
+- Validate that first-time users can go from a natural language training prompt and budget cap to a successful model training run with minimal guidance.
+- Measure whether our current UX surfaces the core value propositions (automatic data discovery, cost guardrails, AutoResearch improvements) clearly to non-team members.
 - Identify bugs, confusing flows, and missing affordances that block users from trusting or reusing the system for their own projects.[page:1]
 
 ## 2. Target Testers & Scenarios
@@ -13,7 +13,7 @@ This page describes our test plan for user testing of the Autonomous ML Training
 ### 2.1 Target Users
 
 - CS/AI students who have done some ML coursework but are not infra experts (e.g., CS229, CS231N, CS224N backgrounds).[page:1]
-- Non-ML researchers (e.g., grad students in other departments) who want a model trained on their data but do not want to manage GPUs or hyperparameters.[page:1]
+- Non-ML researchers (e.g., grad students in other departments) who want a model trained on their data but do not want to manage GPUs or hyperparameters.
 
 ### 2.2 Core Scenarios
 
@@ -29,7 +29,7 @@ We design tasks around three representative flows:
 
 3. **“Fast-forwarded” experienced user**  
    - We pre-populate logs and artifacts to simulate a power user who has run several experiments already.  
-   - Exercises: How easily a new tester understands past AutoResearch decisions, reads the research diary, and reruns or extends a prior experiment.[page:1]
+   - Exercises: How easily a new tester understands past AutoResearch decisions, reads the research diary, and reruns or extends a prior experiment.
 
 ## 3. What We Want to Learn
 
