@@ -39,7 +39,7 @@ few questions.
 
 ## 4. Setup (2–3 min)
 
-We keep instructions minimal — no walkthroughs.
+We keep instructions minimal. No walkthroughs.
 
 Provide testers with one printed card:
 
