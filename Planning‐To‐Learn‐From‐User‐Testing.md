@@ -1,6 +1,6 @@
 # Planning To Learn From User Testing
 
-This page describes our test plan for user testing of the Autonomous ML Training Agent and how we will turn feedback into actionable issues in our repository.[page:1]
+This page describes our test plan for user testing of the Autonomous ML Training Agent and how we will turn feedback into actionable issues in our repository.
 
 ## 1. Goals of User Testing
 
@@ -12,7 +12,7 @@ This page describes our test plan for user testing of the Autonomous ML Training
 
 ### 2.1 Target Users
 
-- CS/AI students who have done some ML coursework but are not infra experts (e.g., CS229, CS231N, CS224N backgrounds).[page:1]
+- CS/AI students who have done some ML coursework but are not infra experts (e.g., CS229, CS231N, CS224N backgrounds).
 - Non-ML researchers (e.g., grad students in other departments) who want a model trained on their data but do not want to manage GPUs or hyperparameters.
 
 ### 2.2 Core Scenarios
@@ -25,7 +25,7 @@ We design tasks around three representative flows:
 
 2. **Fine-tuning a language model with a modest budget**  
    - Example: “Fine-tune a small LLM to classify GitHub issues by priority with a \$40 budget.”  
-   - Exercises: AutoResearch loop, evaluation metrics, interpretability of logs/“research diary.”[page:1]
+   - Exercises: AutoResearch loop, evaluation metrics, interpretability of logs/“research diary.”
 
 3. **“Fast-forwarded” experienced user**  
    - We pre-populate logs and artifacts to simulate a power user who has run several experiments already.  
@@ -40,7 +40,7 @@ For each session we’ll focus on:
 
 - **UI / UX clarity**  
   - Are the entry points, flags, and outputs of the CLI UI self-explanatory?  
-  - Are cost guardrails (warnings at 90%, termination at 100%) clearly communicated?[page:1]
+  - Are cost guardrails (warnings at 90%, termination at 100%) clearly communicated?
 
 - **Core value / benefits**  
   - Do users understand the difference between our system and manually setting up a training job?  
@@ -48,7 +48,7 @@ For each session we’ll focus on:
 
 - **Performance & robustness**  
   - How does the system behave when multiple users launch runs in close succession (local multi-session simulation)?  
-  - Are there surprising slowdowns or failure modes in AutoResearch or DataGen when runs are chained?[page:1]
+  - Are there surprising slowdowns or failure modes in AutoResearch or DataGen when runs are chained?
 
 ## 4. Test Session Structure
 
@@ -57,7 +57,7 @@ For each session we’ll focus on:
 We will:
 
 - Thank testers and clarify we are evaluating the product, not them.
-- Explain the target audience: students and researchers who want to train models without worrying about infra or surprise bills.[page:1]
+- Explain the target audience: students and researchers who want to train models without worrying about infra or surprise bills.
 - Set expectations: 10–15 minutes of hands-on use, followed by a short debrief survey.
 
 Example script:
@@ -70,7 +70,7 @@ We keep instructions minimal:
 
 - Provide a one-page cheat sheet with:
   - How to run the CLI entry command (with example arguments).  
-  - Where logs and artifacts appear (e.g., `./logs`, `./runs`, `./models`).[page:1]
+  - Where logs and artifacts appear (e.g., `./logs`, `./runs`, `./models`).
 - Provide 2–3 pre-baked test prompts and budgets they can copy–paste.
 - Ask them to “start from scratch” as if they just cloned the repo, but we pre-install dependencies and secrets.
 
@@ -85,12 +85,12 @@ Each tester gets at least one of:
   - Goal: reach a completed run and interpret the final metrics.
 
 - **Task B (AutoResearch emphasis)**  
-  - Start a run using AutoResearch and inspect the research diary/logs to identify one “good” and one “bad” experiment.[page:1]  
+  - Start a run using AutoResearch and inspect the research diary/logs to identify one “good” and one “bad” experiment. 
   - Goal: test interpretability of the AutoResearch loop and its reporting.
 
 - **Task C (Fast-forwarded power user)**  
   - Open a pre-populated run directory with previous experiments and logs.  
-  - Goal: answer: “What did the system try? What worked? What would you run next?”[page:1]
+  - Goal: answer: “What did the system try? What worked? What would you run next?”
 
 We may also seed optional “stretch” tasks (e.g., different budgets or task types).
 
@@ -162,7 +162,7 @@ Each intervention is noted in session notes so we can distinguish organic succes
 Beyond single-user sessions, we will run:
 
 - **Multi-run stress tests**  
-  - Multiple back-to-back runs from different terminals on the same machine or simulated users, to surface performance bottlenecks and logging issues around AutoResearch and Cost Manager.[page:1]
+  - Multiple back-to-back runs from different terminals on the same machine or simulated users, to surface performance bottlenecks and logging issues around AutoResearch and Cost Manager.
 
 - **Fast-forwarded data scenarios**  
   - Pre-populate the system with:
@@ -170,7 +170,7 @@ Beyond single-user sessions, we will run:
     - Multiple stored model checkpoints and cost breakdowns.  
   - Ask testers to interpret this state and decide what to run next, focusing on:
     - Whether logs and cost breakdowns are understandable.
-    - Whether users can quickly find “the best” model or run.[page:1]
+    - Whether users can quickly find “the best” model or run.
 
 ## 8. Turning Feedback Into Action
 
