@@ -1,4 +1,4 @@
-# User Testing Plan — Nemoral
+# User Testing Plan: Nemoral
 
 ## 1. Goals
 
