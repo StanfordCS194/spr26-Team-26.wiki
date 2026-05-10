@@ -1,191 +1,180 @@
-# Planning To Learn From User Testing
+# User Testing Plan — Nemoral
 
-This page describes our test plan for user testing of the Autonomous ML Training Agent and how we will turn feedback into actionable issues in our repository.
+## 1. Goals
 
-## 1. Goals of User Testing
+- Verify that first-time users can go from a plain-English prompt and budget
+  to understanding a completed training run without help from the team.
+- Determine whether the three skill-level views (Beginner / Intermediate / Expert)
+  are self-explanatory and surfaced to the right users.
+- Find out whether the two approval gates (dataset preview, model plan) build
+  trust or create friction.
+- Identify where users lose confidence in the agent's decisions.
 
-- Validate that first-time users can go from a natural language training prompt and budget cap to a successful model training run with minimal guidance.
-- Measure whether our current UX surfaces the core value propositions (automatic data discovery, cost guardrails, AutoResearch improvements) clearly to non-team members.
-- Identify bugs, confusing flows, and missing affordances that block users from trusting or reusing the system for their own projects.[page:1]
+---
 
-## 2. Target Testers & Scenarios
+## 2. Target Testers
 
-### 2.1 Target Users
+- **Primary:** CS/AI students with ML coursework but no distributed training
+  experience (CS229, CS231N, CS224N backgrounds). These are users who know
+  what a loss curve is but have never written a training loop from scratch.
+- **Secondary:** Grad students in adjacent fields (bio, econ, social science)
+  who have data and a modeling goal but no ML infra experience.
 
-- CS/AI students who have done some ML coursework but are not infra experts (e.g., CS229, CS231N, CS224N backgrounds).
-- Non-ML researchers (e.g., grad students in other departments) who want a model trained on their data but do not want to manage GPUs or hyperparameters.
+---
 
-### 2.2 Core Scenarios
+## 3. Welcome & Orientation (2–3 min)
 
-We design tasks around three representative flows:
+Thank testers and clarify: **we are testing the product, not you.**
 
-1. **Basic classification on public data**  
-   - Example: “Train a sentiment classifier on movie reviews with a \$20 budget.”  
-   - Exercises: Manager Agent flow, HuggingFace-based Data Generator, Decision Engine choosing fine-tune, Cost Manager reporting spend.[page:1]
+Script:
+> "This is a tool that takes a plain-English description of what you want to
+> train and a dollar budget, then figures out data, model selection, and
+> hyperparameters automatically. Think aloud as you go — confusion is the most
+> useful signal you can give us."
 
-2. **Fine-tuning a language model with a modest budget**  
-   - Example: “Fine-tune a small LLM to classify GitHub issues by priority with a \$40 budget.”  
-   - Exercises: AutoResearch loop, evaluation metrics, interpretability of logs/“research diary.”
+Let them know they'll spend about 10–15 minutes using the app and then answer a
+few questions.
 
-3. **“Fast-forwarded” experienced user**  
-   - We pre-populate logs and artifacts to simulate a power user who has run several experiments already.  
-   - Exercises: How easily a new tester understands past AutoResearch decisions, reads the research diary, and reruns or extends a prior experiment.
+---
 
-## 3. What We Want to Learn
+## 4. Setup (2–3 min)
 
-For each session we’ll focus on:
+We keep instructions minimal — no walkthroughs.
 
-- **Basic functionality**  
-  - Can testers: enter a prompt and budget, launch a run, monitor progress, and retrieve/understand the trained model plus metrics?[page:1]
+Provide testers with one printed card:
 
-- **UI / UX clarity**  
-  - Are the entry points, flags, and outputs of the CLI UI self-explanatory?  
-  - Are cost guardrails (warnings at 90%, termination at 100%) clearly communicated?
+| What to do | Detail |
+|---|---|
+| Open | The URL or local port we give you |
+| Pick a skill level | Whatever feels right for you |
+| Use one of the prompts below | Or write your own |
+| Approve or reject as you see fit | There are no wrong answers |
 
-- **Core value / benefits**  
-  - Do users understand the difference between our system and manually setting up a training job?  
-  - After using the tool, would they trust it with their own project, and under what conditions?
+**Pre-baked prompts (pick one):**
+1. "Train a sentiment classifier on movie reviews with a $20 budget."
+2. "Fine-tune a model to classify GitHub issues by priority with a $30 budget."
+3. "I have customer support tickets — train a model to route them to the right team."
 
-- **Performance & robustness**  
-  - How does the system behave when multiple users launch runs in close succession (local multi-session simulation)?  
-  - Are there surprising slowdowns or failure modes in AutoResearch or DataGen when runs are chained?
+We pre-load dependencies and configure the app. Testers start from the
+InputForm, as a fresh user would.
 
-## 4. Test Session Structure
+---
 
-### 4.1 Welcome & Orientation (2–3 minutes)
+## 5. Task Flows
 
-We will:
+Each tester completes **one primary task** based on their background, then an
+optional stretch task.
 
-- Thank testers and clarify we are evaluating the product, not them.
-- Explain the target audience: students and researchers who want to train models without worrying about infra or surprise bills.
-- Set expectations: 10–15 minutes of hands-on use, followed by a short debrief survey.
+### Task A — New user, full flow (all testers)
 
-Example script:
+1. Open the app. Select whichever skill level feels right.
+2. Enter a prompt and budget from the card and hit Start.
+3. When the dataset preview appears, review it and approve or reject.
+4. When the model plan appears, review it and approve or reject.
+5. Watch the training run. Identify one thing that surprised you.
+6. At completion, answer: "Would you trust this model for your use case?"
 
-> “You’ll be using an ML training agent that takes a natural language prompt and a budget and then automatically figures out data, models, and hyperparameters. Please think aloud as you go; your confusions are especially useful to us.”
+*What we're learning:* whether users can navigate the form → two approval gates
+→ dashboard flow without prompting; whether the DataPreview and ApprovalCheckpoint
+communicate enough to feel safe clicking Approve.
 
-### 4.2 Setup & Instructions (2–3 minutes)
+### Task B — Research diary interpretation (ML-background testers)
 
-We keep instructions minimal:
+We pre-load a completed run state with 12–15 iterations already in the diary
+(a mix of KEPT and REVERTED experiments, with diffs and reasoning visible).
 
-- Provide a one-page cheat sheet with:
-  - How to run the CLI entry command (with example arguments).  
-  - Where logs and artifacts appear (e.g., `./logs`, `./runs`, `./models`).
-- Provide 2–3 pre-baked test prompts and budgets they can copy–paste.
-- Ask them to “start from scratch” as if they just cloned the repo, but we pre-install dependencies and secrets.
+1. Open the app to this pre-loaded state.
+2. Answer: "What did the agent try? What worked?"
+3. Answer: "What would you tell it to try next?"
+4. Open any iteration's diff and explain what changed.
 
-We encourage thinking aloud and only step in if they are completely stuck for more than a couple minutes.
+*What we're learning:* whether the IterationsList, DiffViewer, and reasoning
+panel in the dashboard are interpretable to someone who didn't run the experiment.
+This is the "fast-forwarded power user" scenario without requiring a live run.
 
-### 4.3 Task Flows
+### Task C — A/B skill level comparison
 
-Each tester gets at least one of:
+Split testers roughly evenly:
 
-- **Task A (Baseline user)**  
-  - Run the system with a provided classification task and a \$20 budget.  
-  - Goal: reach a completed run and interpret the final metrics.
+- **Group 1:** Start at Beginner. Complete Task A. At the end, switch to Expert
+  and note what changed.
+- **Group 2:** Start at Expert. Complete Task A.
 
-- **Task B (AutoResearch emphasis)**  
-  - Start a run using AutoResearch and inspect the research diary/logs to identify one “good” and one “bad” experiment. 
-  - Goal: test interpretability of the AutoResearch loop and its reporting.
+*What we're learning:* whether Beginner view hides the right things (logs filtered
+by `minLevel`, no SearchSpaceViz, no diff viewer), and whether Expert users find
+the additional panels useful or overwhelming. This tests the core design decision
+in Hayley's feature directly.
 
-- **Task C (Fast-forwarded power user)**  
-  - Open a pre-populated run directory with previous experiments and logs.  
-  - Goal: answer: “What did the system try? What worked? What would you run next?”
+---
 
-We may also seed optional “stretch” tasks (e.g., different budgets or task types).
+## 6. Feedback Capture — Primary: Observer Notes → GitHub Issues
 
-## 5. Feedback Capture Mechanism
+One team member observes silently and takes timestamped notes in a shared
+doc during each session. Immediately after, they file issues using this template:
 
-We use one primary channel plus one secondary channel.
+Title: [User Testing] <short description>
+Labels: user-testing + one of: bug | usability | enhancement
 
-### 5.1 Primary: Teammate Note-Taking + GitHub Issues
+Context
 
-- One team member quietly observes and takes structured notes tied to timestamps/events.
-- Immediately after each session, the notetaker files one or more issues in the repo using a custom GitHub issue template labeled `usability`, `bug`, or `enhancement`.[web:8]
-- Benefits:
-  - Standardized data capture.
-  - Direct integration into project management.
-  - Easy aggregation of recurring pain points.
+Date / tester #:
+Skill level selected:
+Task (A / B / C):
+Observed behavior
 
-Proposed template structure:
+What the user did:
+Where they paused, re-read, or asked a question:
+Any error states hit:
+Expected / assumed behavior
 
-```md
-Title: [User Testing] <Short description>
+What the user thought would happen:
+Severity
 
-Labels: usability, <bug|enhancement>
+ P0 — blocked, could not continue
+ P1 — significant confusion or hesitation
+ P2 — minor friction
+Proposed next step
 
-**Context**
-- Date:
-- Tester persona (student / non-ML researcher / other):
-- Scenario (Task A/B/C):
+Quick fix (if obvious):
+Open question for the team:
 
-**Observed Behavior**
-- What the user did:
-- Where they hesitated / got confused:
-- Unexpected errors / logs:
 
-**Expected / Ideal Experience**
-- What they wanted or assumed would happen:
+We file at least one issue per session. All issues get the `user-testing` label
+and are linked from this page after testing.
 
-**Severity**
-- [ ] P0 – critical blocker
-- [ ] P1 – major friction
-- [ ] P2 – minor papercut
+---
 
-**Proposed Next Step**
-- Quick fix idea (if obvious):
-- Open questions:
-```
+## 7. Intervention Policy
 
-### 5.2 Secondary: Post-Session Online Form
+Default: **let users struggle.** A user spending 90 seconds figuring out the
+skill-level selector is more informative than us explaining it.
 
-After each session, testers fill a short form (e.g., Google Form) with:
+Intervene only if a user is completely blocked for more than 2 minutes on the
+same step. When intervening: ask "what are you looking for right now?" — do not
+point to the answer. Note every intervention in session notes.
 
-- Overall clarity (1–5).  
-- Perceived value of the tool (1–5).  
-- “Would you use this in your own project?” (Yes/No/Maybe + why).  
-- One thing they liked, one thing they disliked, one thing they’d change.
+---
 
-We will link the form here once created and later summarize aggregate responses.
+## 8. What We Are Not Testing
 
-## 6. Intervention Policy
+The backend training pipeline (Tinker job submission, live GPU runs) is not
+available for user testing. All runs use simulated state in the frontend. Do
+not tell testers this explicitly — observe whether they notice or ask.
 
-- **Default:** Let users struggle just enough to expose UX issues, but avoid long unproductive stalls.
-- If a user is stuck for >2 minutes:
-  - The observer may ask: “What are you looking for right now?”  
-  - Offer one hint (e.g., point to a documented flag) and then step back.
+---
 
-Each intervention is noted in session notes so we can distinguish organic successes from rescued ones.
+## 9. Turning Feedback Into Action
 
-## 7. Performance & “Long-Term Use” Testing
+After all sessions:
 
-Beyond single-user sessions, we will run:
+1. Triage all `user-testing` issues into two buckets:
+   - **Before demo:** P0 blockers and P1 usability fixes.
+   - **Post-demo backlog:** P2 papercuts and feature requests.
+2. Identify any finding that appears in ≥2 sessions — that's a pattern, not
+   an outlier, and gets a milestone tag.
+3. Add a **Findings** subsection below this section with: top 3 themes,
+   links to representative issues, and one sentence on what we changed as
+   a result.
 
-- **Multi-run stress tests**  
-  - Multiple back-to-back runs from different terminals on the same machine or simulated users, to surface performance bottlenecks and logging issues around AutoResearch and Cost Manager.
-
-- **Fast-forwarded data scenarios**  
-  - Pre-populate the system with:
-    - A large research diary with many iterations.
-    - Multiple stored model checkpoints and cost breakdowns.  
-  - Ask testers to interpret this state and decide what to run next, focusing on:
-    - Whether logs and cost breakdowns are understandable.
-    - Whether users can quickly find “the best” model or run.
-
-## 8. Turning Feedback Into Action
-
-### 8.1 Groomed Issue List
-
-- All session-derived issues will be:
-  - Labeled `user-testing`.
-  - Linked back to this page or a specific session date.
-- Once per week we:
-  - Triage issues into milestones (e.g., “Midpoint Polish”, “Demo-readiness”).  
-  - Convert high-impact findings into concrete tasks (e.g., “Add `--dry-run` flag”, “Improve CLI help text for `--budget`”).
-
-### 8.2 Wiki References
-
-After the first round of tests, we will add:
-
-- A **Findings** subsection summarizing themes (e.g., confusion around budget, desire for a web UI).  
-- Links to representative GitHub issues created from testing, demonstrating quantity and quality of captured feedback.
+### Findings
+*(To be filled in after testing sessions.)*
