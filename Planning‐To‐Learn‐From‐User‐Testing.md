@@ -29,7 +29,7 @@ Thank testers and clarify: **we are testing the product, not you.**
 Script:
 > "This is a tool that takes a plain-English description of what you want to
 > train and a dollar budget, then figures out data, model selection, and
-> hyperparameters automatically. Think aloud as you go — confusion is the most
+> hyperparameters automatically. Think aloud as you go; confusion is the most
 > useful signal you can give us."
 
 Let them know they'll spend about 10–15 minutes using the app and then answer a
@@ -170,7 +170,7 @@ After all sessions:
 1. Triage all `user-testing` issues into two buckets:
    - **Before demo:** P0 blockers and P1 usability fixes.
    - **Post-demo backlog:** P2 papercuts and feature requests.
-2. Identify any finding that appears in ≥2 sessions — that's a pattern, not
+2. Identify any finding that appears in ≥2 sessions; that's a pattern, not
    an outlier, and gets a milestone tag.
 3. Add a **Findings** subsection below this section with: top 3 themes,
    links to representative issues, and one sentence on what we changed as
