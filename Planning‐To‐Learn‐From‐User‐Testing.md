@@ -104,37 +104,11 @@ optional stretch task.
 → dashboard flow without prompting; whether the DataPreview and ApprovalCheckpoint
 communicate enough to feel safe clicking Approve.
 
-### Task B — Research diary interpretation (ML-background testers)
-
-We pre-load a completed run state with 12–15 iterations already in the diary
-(a mix of KEPT and REVERTED experiments, with diffs and reasoning visible).
-
-1. Open the app to this pre-loaded state.
-2. Answer: "What did the agent try? What worked?"
-3. Answer: "What would you tell it to try next?"
-4. Open any iteration's diff and explain what changed.
-
-*What we're learning:* whether the IterationsList, DiffViewer, and reasoning
-panel in the dashboard are interpretable to someone who didn't run the experiment.
-This is the "fast-forwarded power user" scenario without requiring a live run.
-
-### Task C — A/B skill level comparison
-
-Split testers roughly evenly:
-
-- **Group 1:** Start at Beginner. Complete Task A. At the end, switch to Expert
-  and note what changed.
-- **Group 2:** Start at Expert. Complete Task A.
-
-*What we're learning:* whether Beginner view hides the right things (logs filtered
-by `minLevel`, no SearchSpaceViz, no diff viewer), and whether Expert users find
-the additional panels useful or overwhelming. This tests the core design decision
-in Hayley's feature directly.
-
 ---
 
 ## 6. Feedback Capture — Primary: Observer Notes → GitHub Issues
 
+Voice memo recording and google form. 
 One team member observes silently and takes timestamped notes in a shared
 doc during each session. Immediately after, they file issues using this template:
 
@@ -164,19 +138,12 @@ Proposed next step
 Quick fix (if obvious):
 Open question for the team:
 
-
-We file at least one issue per session. All issues get the `user-testing` label
-and are linked from this page after testing.
-
 ---
 
 ## 7. Intervention Policy
 
-Default: **let users struggle.** A user spending 90 seconds figuring out the
-skill-level selector is more informative than us explaining it.
-
 Intervene only if a user is completely blocked for more than 2 minutes on the
-same step. When intervening: ask "what are you looking for right now?" — do not
+same step. When intervening: ask "what are you looking for right now?"; do not
 point to the answer. Note every intervention in session notes.
 
 ---
@@ -185,7 +152,7 @@ point to the answer. Note every intervention in session notes.
 
 The backend training pipeline (Tinker job submission, live GPU runs) is not
 available for user testing. All runs use simulated state in the frontend. Do
-not tell testers this explicitly — observe whether they notice or ask.
+not tell testers this explicitly; observe whether they notice or ask.
 
 ---
 
