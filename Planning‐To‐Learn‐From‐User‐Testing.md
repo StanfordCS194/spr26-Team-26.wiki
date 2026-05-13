@@ -2,7 +2,7 @@
 
 ## 1. Goals
 
-- Verify that first-time users can go from a plain-English prompt and budget
+- Verify that first-time users can go from one of the pre-selected prompts and budget constraint
   to understanding a completed training run without help from the team.
 - Determine whether the three skill-level views (Beginner / Intermediate / Expert)
   are self-explanatory and surfaced to the right users.
