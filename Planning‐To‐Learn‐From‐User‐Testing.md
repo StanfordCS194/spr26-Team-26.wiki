@@ -32,6 +32,7 @@ Script:
 > hyperparameters automatically. Think aloud as you go; confusion is the most
 > useful signal you can give us."
 
+
 Let them know they'll spend about 10–15 minutes using the app and then answer a
 few questions.
 
@@ -51,9 +52,35 @@ Provide testers with one printed card:
 | Approve or reject as you see fit | There are no wrong answers |
 
 **Pre-baked prompts (pick one):**
-1. "Train a sentiment classifier on movie reviews with a $20 budget."
-2. "Fine-tune a model to classify GitHub issues by priority with a $30 budget."
-3. "I have customer support tickets — train a model to route them to the right team."
+__Text Classification__
+1. "Classify whether a movie review is positive or negative."
+2. "Detect if a Tweet is hate speech or not"
+3. "Classify news articles into categories like sports, politics, and tech"
+4. "Classify customer support tickets by department"
+5. "Classify whether two sentences are a paraphrase of each other."
+
+_Question Answering_
+1. "Answer questions about passages of text"
+2. "Build a Q&A model that reads a paragraph and answers factual questions" 
+
+_Natural Language Inference_
+1. "Determine if a hypothesis is entailed, contradicted, or neutral given a premise"
+
+_Summarization_
+1. "Summarize long news articles into a few sentences" 
+2. "Condense scientific papers into abstracts" 
+
+_Conversational / Instruction Following_
+1. "Fine-tune a model to follow human instructions and be helpful"
+2. "Train a chatbot on human feedback conversations"
+
+_Token Classification (NER)_
+1. "Extract named entities like people, places, and organizations from text"
+2. "Tag parts of speech in English sentences" 
+
+_Translation_
+1. "Translate English sentences to French"
+2  "Translate English to German"
 
 We pre-load dependencies and configure the app. Testers start from the
 InputForm, as a fresh user would.
