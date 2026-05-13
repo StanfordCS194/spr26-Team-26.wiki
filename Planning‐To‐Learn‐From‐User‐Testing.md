@@ -42,8 +42,6 @@ few questions.
 
 We keep instructions minimal. No walkthroughs.
 
-Provide testers with one printed card:
-
 | What to do | Detail |
 |---|---|
 | Open | The URL or local port we give you |
