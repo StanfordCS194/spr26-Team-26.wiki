@@ -174,3 +174,8 @@ https://docs.google.com/forms/d/e/1FAIpQLScQa9JzJX3xgLitElh0A-Mbf2FtUDZpGT4__wi2
 
 ### Findings
 *(To be filled in after testing sessions.)*
+
+Red progress bar for compute cost indicates failure to the users
+Not fully clear what the output of the system is
+Some confusion over data surfacing before approval gate. 
+More explicit tool tips
