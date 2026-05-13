@@ -52,7 +52,8 @@ Provide testers with one printed card:
 | Approve or reject as you see fit | There are no wrong answers |
 
 **Pre-baked prompts (pick one):**
-__Text Classification__
+
+_Text Classification_
 1. "Classify whether a movie review is positive or negative."
 2. "Detect if a Tweet is hate speech or not"
 3. "Classify news articles into categories like sports, politics, and tech"
